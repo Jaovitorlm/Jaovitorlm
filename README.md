@@ -1,5 +1,7 @@
 ## Olá, Mundo! 🌍
 
+🌐 **Portfólio:** [joaovitorlima.vercel.app](https://joaovitorlima.vercel.app)
+
 Bem-vindo ao meu perfil! Sou **João Vitor Lima Magalhães**, de Uberlândia (MG). Sou formado em **Agronomia** e hoje estou construindo minha carreira em **tecnologia, dados e IA**.
 
 - 🎓 Estudante de **Gestão da Informação** na **UFU** (previsão de conclusão: 2028).
@@ -22,6 +24,8 @@ Bem-vindo ao meu perfil! Sou **João Vitor Lima Magalhães**, de Uberlândia (MG
 
 ## Hello, World! 🌍
 
+🌐 **Portfolio:** [joaovitorlima.vercel.app](https://joaovitorlima.vercel.app/en.html)
+
 Welcome to my profile! I'm **João Vitor Lima Magalhães**, from Uberlândia, Brazil. I have a degree in **Agronomy** and I'm now building my career in **technology, data and AI**.
 
 - 🎓 **Information Management** student at **UFU** (Federal University of Uberlândia), expected to graduate in 2028.
@@ -39,6 +43,18 @@ Welcome to my profile! I'm **João Vitor Lima Magalhães**, from Uberlândia, Br
 - 💬 Ask me about AI, tool calling, prompt engineering or my journey from **agronomy to tech**!
 
 - ⚡ Fun fact: I love exploring new restaurants and cafés with my wife, and I enjoy playing strategy games online!
+
+---
+
+### 🚀 Projetos / Projects
+
+| | |
+|---|---|
+| 🧾 **[Emissor de NFS-e](https://github.com/Jaovitorlm/nfse-emissor)** | Sistema que uso para emitir minhas notas fiscais: XML-DSig com e-CNPJ, mTLS na API nacional, PTAX do BCB. FastAPI + Next.js + Postgres. |
+| ⚖️ **[Magistrivia](https://github.com/Jaovitorlm/ProjetoMagistrivia)** · [jogar](https://projetomagistrivia.vercel.app) | Trivia para concursos da magistratura (ENAM): duelos contra bots e Lei Seca. React + TypeScript + PWA. |
+| 🎲 **[Banco Imobiliário Uberlândia](https://github.com/Jaovitorlm/ProjetoGame)** · [jogar](https://uaipoly.onrender.com) | Jogo de tabuleiro multiplayer pelo celular, online ou no Wi-Fi de casa. TypeScript + Socket.IO. |
+| 💳 **[SmartSub](https://github.com/Jaovitorlm/smartsub-mvp)** · [abrir](https://smartsub-mu.vercel.app) | PWA de gestão de assinaturas, feito em grupo na UFU. |
+| 🎤 **[Karaokê Local](https://github.com/Jaovitorlm/karaoke)** | Separa voz e instrumental, sincroniza a letra e avalia a afinação. Python + FastAPI. |
 
 ---
 
@@ -64,6 +80,7 @@ Welcome to my profile! I'm **João Vitor Lima Magalhães**, from Uberlândia, Br
 
 ### 📬 Let's Connect!
 <div>
+<a href="https://joaovitorlima.vercel.app"><img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/joaovitorlm/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:jvlima.1000@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 <a href="https://www.instagram.com/joaovitor_lm/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
