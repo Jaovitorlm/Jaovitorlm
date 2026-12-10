@@ -1,27 +1,3 @@
-## Olá, Mundo! 🌍
-
-🌐 **Portfólio:** [joaovitorlima.vercel.app](https://joaovitorlima.vercel.app)
-
-Bem-vindo ao meu perfil! Sou **João Vitor Lima Magalhães**, de Uberlândia (MG). Sou formado em **Agronomia** e hoje estou construindo minha carreira em **tecnologia, dados e IA**.
-
-- 🎓 Estudante de **Gestão da Informação** na **UFU** (previsão de conclusão: 2028).
-
-- 🤖 Trabalho como **freelancer em treinamento de IA**, criando e revisando tarefas para modelos de linguagem:
-  - **Fleet:** Quality Assurance de tarefas de **tool calling (function calling)** e criação de prompts e workflows estruturados.
-  - **Outlier:** engenharia de prompts, depuração e revisão de código em **C++, Python e Java** (LatAm Coders).
-  - **Stellar:** design de tarefas de **navegação web** e raciocínio estruturado para modelos de IA.
-  - **Alignerr:** rotulagem e revisão de dados multimodais (texto, imagem, vídeo e áudio) com **Labelbox**.
-
-- 📘 Concluí o **Oracle Next Education (ONE)**, com a trilha de **Data Science + IA** (Python, SQL e fundamentos de dados), e o **Programa 1000DEVs** (Java), da Mesttra com Johnson & Johnson MedTech e Hospital Albert Einstein.
-
-- 🔭 Interesses atuais: **agentes de IA**, **automação de processos** e **cibersegurança**.
-
-- 💬 Pode me perguntar sobre IA, tool calling, engenharia de prompts ou sobre a transição da **agronomia para a tecnologia**!
-
-- ⚡ Fato curioso: adoro explorar **novos restaurantes e cafés** com minha esposa e jogar **games de estratégia online**!
-
----
-
 ## Hello, World! 🌍
 
 🌐 **Portfolio:** [joaovitorlima.vercel.app](https://joaovitorlima.vercel.app/en.html)
@@ -43,6 +19,30 @@ Welcome to my profile! I'm **João Vitor Lima Magalhães**, from Uberlândia, Br
 - 💬 Ask me about AI, tool calling, prompt engineering or my journey from **agronomy to tech**!
 
 - ⚡ Fun fact: I love exploring new restaurants and cafés with my wife, and I enjoy playing strategy games online!
+
+---
+
+## Olá, Mundo! 🌍
+
+🌐 **Portfólio:** [joaovitorlima.vercel.app](https://joaovitorlima.vercel.app)
+
+Bem-vindo ao meu perfil! Sou **João Vitor Lima Magalhães**, de Uberlândia (MG). Sou formado em **Agronomia** e hoje estou construindo minha carreira em **tecnologia, dados e IA**.
+
+- 🎓 Estudante de **Gestão da Informação** na **UFU** (previsão de conclusão: 2028).
+
+- 🤖 Trabalho como **freelancer em treinamento de IA**, criando e revisando tarefas para modelos de linguagem:
+  - **Fleet:** Quality Assurance de tarefas de **tool calling (function calling)** e criação de prompts e workflows estruturados.
+  - **Outlier:** engenharia de prompts, depuração e revisão de código em **C++, Python e Java** (LatAm Coders).
+  - **Stellar:** design de tarefas de **navegação web** e raciocínio estruturado para modelos de IA.
+  - **Alignerr:** rotulagem e revisão de dados multimodais (texto, imagem, vídeo e áudio) com **Labelbox**.
+
+- 📘 Concluí o **Oracle Next Education (ONE)**, com a trilha de **Data Science + IA** (Python, SQL e fundamentos de dados), e o **Programa 1000DEVs** (Java), da Mesttra com Johnson & Johnson MedTech e Hospital Albert Einstein.
+
+- 🔭 Interesses atuais: **agentes de IA**, **automação de processos** e **cibersegurança**.
+
+- 💬 Pode me perguntar sobre IA, tool calling, engenharia de prompts ou sobre a transição da **agronomia para a tecnologia**!
+
+- ⚡ Fato curioso: adoro explorar **novos restaurantes e cafés** com minha esposa e jogar **games de estratégia online**!
 
 ---
 
